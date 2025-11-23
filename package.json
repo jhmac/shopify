@@ -1,0 +1,28 @@
+{
+  "name": "shopify-graphql-crud-app",
+  "version": "1.0.0",
+  "description": "Fullstack CRUD application for Shopify GraphQL Admin API",
+  "main": "server/index.js",
+  "type": "module",
+  "scripts": {
+    "dev": "concurrently \"npm run server\" \"npm run client\"",
+    "server": "node --watch server/index.js",
+    "client": "cd client && npm run dev",
+    "build": "cd client && npm run build",
+    "start": "node server/index.js"
+  },
+  "keywords": ["shopify", "graphql", "crud", "admin-api"],
+  "author": "",
+  "license": "MIT",
+  "dependencies": {
+    "@shopify/shopify-api": "^11.0.0",
+    "express": "^4.18.2",
+    "express-session": "^1.17.3",
+    "dotenv": "^16.3.1",
+    "cors": "^2.8.5",
+    "cookie-parser": "^1.4.6"
+  },
+  "devDependencies": {
+    "concurrently": "^8.2.2"
+  }
+}
